@@ -19,7 +19,7 @@ Match the visual design, layout, and interactions as closely as possible. Faithf
 7. Document assumptions or shortcuts in `NOTES.md` at the project root if something cannot be completed.
 
 ## Submission Workflow
-1. Fork `https://github.com/jets-partners-dev/NextJS-Front-End-Dev-Test`.
+1. Fork `https://github.com/Black-Gale-dev/NextJS-Front-End-Dev-Test`.
 2. Create a branch named exactly `Full-Name/City-of-residency` (example: `Ahmed-Ali/Casablanca`).
 3. Build your solution inside a `nextjs-app/[full-name]` folder (or similar) within your branch.
 4. Commit early and often with clear messages.
